@@ -9,8 +9,8 @@ application:
       backend: http://mook:5866/
 services:
   mook:
-    # upstream: docker.io/nikoyomi/mook:0.4.6
-    image: docker.1ms.run/nikoyomi/mook:0.4.6
+    # upstream: docker.io/nikoyomi/mook:0.5.2
+    image: docker.1ms.run/nikoyomi/mook:0.5.2
     environment:
       - TZ=Asia/Shanghai
       - MOOK_PORT=5866
