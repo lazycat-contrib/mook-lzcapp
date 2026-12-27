@@ -1,5 +1,5 @@
 package: community.lazycat.app.mook
-version: 0.6.1
+version: 0.6.2
 name: Mook
 description: "Self-hosted AI-assisted SSH terminal and server management workbench"
 author: NikoYomi
